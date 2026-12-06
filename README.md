@@ -40,7 +40,7 @@ Building reliable backend services, REST APIs, and practical automation tools.
 
 ### GitHub Activity
 
-[![saidul00's GitHub stats](https://github-readme-stats.vercel.app/api?username=saidul00&show_icons=true&theme=github_dark&hide_border=true)](https://github.com/saidul00)
+[![saidul00's GitHub activity](https://streak-stats.demolab.com/?user=saidul00&theme=github-dark&hide_border=true)](https://github.com/saidul00)
 
 ---
 
