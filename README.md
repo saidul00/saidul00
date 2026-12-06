@@ -1,8 +1,6 @@
-# Saidul
+# Hi I am Saidul
 
-**Backend Engineer · Java & Spring Boot · Microservices & Automation**
-
-Building reliable backend services, REST APIs, and practical automation tools.
+A self taught programmer.
 
 ---
 
