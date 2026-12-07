@@ -30,7 +30,7 @@ A self taught programmer.
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| [CallFilter](https://github.com/saidul00/CallFilter) | Offline Android call blocker using `CallScreeningService` to silence unknown callers with a timed bypass mode | Kotlin · Jetpack Compose · Material 3 |
+| [CallGate](https://github.com/saidul00/CallGate) | Offline Android call blocker using `CallScreeningService` to silence unknown callers with a timed bypass mode | Kotlin · Jetpack Compose · Material 3 |
 | [url-shortener](https://github.com/saidul00/url-shortener) | URL shortening service with Spring Security, Bean Validation, JPA persistence, and web UI | Java · Spring Boot · MySQL · HTML |
 | [idle-soap-asmr-bot](https://github.com/saidul00/idle-soap-asmr-bot) | Non-root Android automation & Tkinter desktop GUI powered by OpenCV template matching and ADB | Python · OpenCV · ADB |
 | [BookMyShow](https://github.com/saidul00/BookMyShow) | Movie and show ticket booking backend modeled around real-world booking workflows | Java · Spring Boot · MongoDB |
