@@ -1,6 +1,6 @@
 # Hi I am Saidul
 
-A self taught programmer.
+Code and stuff
 
 
 
