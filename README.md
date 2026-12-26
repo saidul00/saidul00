@@ -9,8 +9,8 @@
 
 ### Featured Projects
 
-| Android |
-| :--- | :--- | :--- |
+| Android app |
+
 | [CallGate](https://github.com/saidul00/CallGate) | Offline Android call blocker|
 
 
