@@ -1,6 +1,6 @@
-# Hi I am Saidul
+# Code and stuff
 
-Code and stuff
+
 
 
 
@@ -9,9 +9,9 @@ Code and stuff
 
 ### Featured Projects
 
-| Project | Description | Stack |
+| Android |
 | :--- | :--- | :--- |
-| [CallGate](https://github.com/saidul00/CallGate) | Offline Android call blocker using `CallScreeningService` to silence unknown callers with a timed bypass mode | Kotlin · Jetpack Compose · Material 3 |
+| [CallGate](https://github.com/saidul00/CallGate) | Offline Android call blocker|
 
 
 ---
