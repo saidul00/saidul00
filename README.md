@@ -7,9 +7,7 @@
 
 ---
 
-### Featured Projects
-
-| Android app |
+### Android app 
 
 | [CallGate](https://github.com/saidul00/CallGate) | Offline Android call blocker|
 
@@ -22,4 +20,3 @@
 
 ---
 
-Connect on [X (@saidul0_0)](https://twitter.com/saidul0_0)
